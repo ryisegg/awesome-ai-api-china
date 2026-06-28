@@ -88,6 +88,14 @@
 
 ---
 
+## 其他可对比平台
+
+| 平台 | 模型 | 计费/充值 | 来源 |
+|------|------|-----------|------|
+| [Tokens Forge](https://tokens-forge.com/) | GPT / Claude / Gemini 等 OpenAI-compatible 模型 | 普通路由使用 RMB Wallet，官方直连使用 Credit；按模型价格与账本记录扣费 | [官网](https://tokens-forge.com/) |
+
+---
+
 ## ⚠️ 避坑指南（重要！）
 
 > 📌 **2026-06 实时提醒**：诗云 API（shiyunapi.com）已因"不可抗因素"暂停运营。**中转站行业确实不稳定，选平台务必谨慎！**
